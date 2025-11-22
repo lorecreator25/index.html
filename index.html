@@ -1,12 +1,196 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lorecreator - Editora de Video Premium</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lorecreator — Edición creativa</title>
+  <meta name="description" content="Lorecreator: edición de video creativa, vibrante y pensada para redes. Cursos y portafolio." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fcfcff; --card:#ffffff;
+      --purple:#7c3aed; --cyan:#06b6d4; --orange:#fb923c;
+      --muted:#6b7280; --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;color:#0f172a;background:var(--bg);-webkit-font-smoothing:antialiased}
+    a{color:inherit}
+    .wrap{max-width:var(--maxw);margin:0 auto;padding:28px 18px}
+    /* NAV */
+    .nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0}
+    .brand{font-weight:700;color:var(--purple);font-size:20px}
+    .cta-small{background:linear-gradient(90deg,var(--purple),#4f46e5);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:28px 0}
+    .eyebrow{display:inline-block;background:rgba(124,58,237,0.08);color:var(--purple);padding:6px 10px;border-radius:999px;font-weight:600;margin-bottom:12px}
+    h1{font-size:38px;margin:0 0 14px 0;line-height:1.02}
+    p.lead{margin:0;color:var(--muted);font-size:16px}
+    .hero-buttons{margin-top:18px;display:flex;gap:12px}
+    .btn-primary{background:linear-gradient(90deg,var(--purple),#3b82f6);color:#fff;padding:12px 16px;border-radius:12px;text-decoration:none;font-weight:700;box-shadow:0 8px 30px rgba(59,130,246,0.12)}
+    .btn-ghost{padding:12px 16px;border-radius:12px;border:1px solid rgba(15,23,42,0.06);background:transparent;text-decoration:none}
+    /* HERO IMAGE */
+    .hero-visual{border-radius:14px;overflow:hidden;background:#000;min-height:260px;display:flex;align-items:center;justify-content:center}
+    .hero-visual img{width:100%;height:100%;object-fit:cover;display:block}
+    /* SECTIONS */
+    section{padding:36px 0}
+    h2{font-size:22px;margin:0 0 12px 0}
+    .grid{display:grid;gap:16px}
+    .services{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    .card{background:var(--card);border-radius:12px;padding:16px;box-shadow:0 6px 20px rgba(15,23,42,0.04)}
+    .portfolio{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:start}
+    .thumb{border-radius:10px;overflow:hidden;display:block;background:#000}
+    .thumb img{width:100%;height:160px;object-fit:cover;display:block}
+    .meta{padding:10px 0;color:var(--muted);font-size:14px}
+    /* VSL */
+    .vsl-wrap{display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:start}
+    .video-frame{background:#000;border-radius:12px;min-height:220px;display:flex;align-items:center;justify-content:center;color:#fff}
+    /* TESTIMONIALS */
+    .test-grid{grid-template-columns:1fr 1fr}
+    .quote{font-style:italic;color:var(--muted)}
+    /* FOOTER */
+    footer{padding:28px 0;color:var(--muted);font-size:14px}
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .vsl-wrap{grid-template-columns:1fr}
+      .test-grid{grid-template-columns:1fr}
+    }
+  </style>
 </head>
 <body>
-    <h1>Bienvenidos a Lorecreator 🎥</h1>
-    <p>Edición de video profesional con calidad cinematográfica.</p>
+  <header class="wrap nav">
+    <div class="brand">Lorecreator</div>
+    <nav>
+      <a class="cta-small" href="#portafolio">Portafolio</a>
+      <a class="cta-small" href="#vsl">VSL</a>
+      <a class="cta-small" href="#curso">Curso</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div>
+        <div class="eyebrow">Edición creativa • Contenido que convierte</div>
+        <h1>Haz que tus videos capten atención en 3 segundos</h1>
+        <p class="lead">Lorecreator crea piezas verticales y horizontales, con ritmo y colorgrade pensados para redes y ventas. Cursos, VSL y edición por encargo.</p>
+        <div class="hero-buttons">
+          <a class="btn-primary" href="#curso">Comprar curso</a>
+          <a class="btn-ghost" href="#portafolio">Ver portafolio</a>
+        </div>
+
+        <div style="margin-top:18px;color:var(--muted);font-size:14px">Clientes: músicos • creadores • marcas independientes</div>
+      </div>
+
+      <aside class="hero-visual" aria-hidden="true">
+        <!-- Si quieres usar la captura que subiste como poster, reemplaza el src por la ruta local:
+             /mnt/data/Captura de pantalla 2025-11-22 175736.png
+             (idealmente súbela a /public y usa /hero-poster.webp)
+        -->
+        <img src="/mnt/data/Captura de pantalla 2025-11-22 175736.png" alt="Lorecreator visual" loading="lazy">
+      </aside>
+    </section>
+
+    <!-- SERVICES -->
+    <section>
+      <h2>Servicios destacados</h2>
+      <div class="grid services">
+        <div class="card">
+          <strong>Edición para redes</strong>
+          <div class="meta">Shorts, Reels, TikTok — hooks, cortes y ritmo optimizado.</div>
+        </div>
+        <div class="card">
+          <strong>Edición narrativa</strong>
+          <div class="meta">Documentales, entrevistas y videos corporativos con storytelling.</div>
+        </div>
+        <div class="card">
+          <strong>VSL & Cursos</strong>
+          <div class="meta">Estructura de ventas, edición emocional y montaje de conversión.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portafolio" style="background:linear-gradient(180deg,#fff,#fbfbff)">
+      <h2>Portafolio</h2>
+      <p style="color:var(--muted);margin-top:8px">Haz clic para abrir el video. (Los videos se cargan solo al reproducir.)</p>
+
+      <div class="grid portfolio" style="margin-top:14px">
+        <!-- tarjeta ejemplo 1 -->
+        <a class="card thumb" href="https://vimeo.com/tu-video-id-1" target="_blank" rel="noopener noreferrer">
+          <img src="/thumb1.webp" alt="Promo banda X" loading="lazy">
+          <div style="padding:10px">
+            <strong>Video promocional - Banda X</strong>
+            <div class="meta">Edición, color grading</div>
+          </div>
+        </a>
+
+        <!-- tarjeta ejemplo 2 -->
+        <a class="card thumb" href="https://vimeo.com/tu-video-id-2" target="_blank" rel="noopener noreferrer">
+          <img src="/thumb2.webp" alt="Clip corporativo" loading="lazy">
+          <div style="padding:10px">
+            <strong>Clip corporativo - Marca Y</strong>
+            <div class="meta">Storytelling y montaje</div>
+          </div>
+        </a>
+
+        <!-- tarjeta ejemplo 3 -->
+        <a class="card thumb" href="https://vimeo.com/tu-video-id-3" target="_blank" rel="noopener noreferrer">
+          <img src="/thumb3.webp" alt="VSL ejemplo" loading="lazy">
+          <div style="padding:10px">
+            <strong>VSL - Curso de fotografía</strong>
+            <div class="meta">Edición y ritmo de conversión</div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- VSL + CTA -->
+    <section id="vsl">
+      <h2>VSL — Video de ventas</h2>
+      <div class="vsl-wrap" style="margin-top:12px">
+        <div>
+          <div class="video-frame" role="region" aria-label="VSL player">
+            <!-- Reemplaza con el embed de Vimeo/Cloudflare Stream -->
+            <small style="color:#9ca3af">Inserta aquí el embed del VSL (Vimeo recomendado).</small>
+          </div>
+          <p style="color:var(--muted);margin-top:12px">Estructura recomendada: Hook (0-15s) → Problema → Solución → Prueba social → Oferta → CTA.</p>
+        </div>
+
+        <aside class="card">
+          <h3 style="margin:0 0 8px 0">Comprar curso</h3>
+          <p class="meta">Acceso inmediato a lecciones, recursos descargables y comunidad.</p>
+          <!-- REEMPLAZA HOTMART_HOTLINK_AQUI por tu hotlink -->
+          <a class="btn-primary" href="https://pay.hotmart.com/HOTMART_HOTLINK_AQUI" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:12px">Comprar en Hotmart</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section>
+      <h2>Testimonios</h2>
+      <div class="grid test-grid" style="margin-top:12px">
+        <div class="card">
+          <div class="quote">"La edición de Lorecreator nos ayudó a duplicar visualizaciones. Profesionalismo total."</div>
+          <div class="meta" style="margin-top:10px">— Cliente A</div>
+        </div>
+        <div class="card">
+          <div class="quote">"El curso tiene estructura clara y resultados rápidos. Recomendado."</div>
+          <div class="meta" style="margin-top:10px">— Cliente B</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer style="border-top:1px solid #eef2ff;background:var(--bg)">
+    <div class="wrap" style="display:flex;justify-content:space-between;gap:12px;align-items:center">
+      <div>
+        <strong>Lorecreator</strong>
+        <div style="color:var(--muted);margin-top:6px">Editora creativa • contacto: lorecreator@example.com</div>
+      </div>
+      <div style="color:var(--muted)">Instagram • YouTube • WhatsApp</div>
+    </div>
+  </footer>
 </body>
 </html>
